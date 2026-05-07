@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | AURELIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="scrolled">
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-tools">
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main style="margin-top: 8rem; padding-bottom: 8rem;">
+        <section class="section">
+            <div class="container" style="max-width: 1200px; margin: 0 auto;">
+                <h1 class="serif fade-in" style="font-size: 3rem; margin-bottom: 3rem; text-align: center;">Secure Checkout</h1>
+                
+                <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem;">
+                    <!-- Payment Details -->
+                    <div class="fade-in">
+                        <h3 class="serif" style="margin-bottom: 2rem;">Shipping & Payment</h3>
+                        <form id="checkout-form">
+                            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Address</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" id="card-number" class="form-control" placeholder="0000 0000 0000 0000" required>
+                            </div>
+                            <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label>Expiry (MM/YY)</label>
+                                    <input type="text" id="card-expiry" class="form-control" placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>CVV</label>
+                                    <input type="text" id="card-cvv" class="form-control" placeholder="123" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width: 100%; margin-top: 2rem;">Complete Purchase</button>
+                        </form>
+                    </div>
+
+                    <!-- Order Summary -->
+                    <div class="fade-in" style="background: var(--gray); padding: 3rem; height: fit-content;">
+                        <h3 class="serif" style="margin-bottom: 2rem;">Order Summary</h3>
+                        <div id="order-summary">
+                            <!-- Populated by script.js -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--obsidian); color: #888; padding: 4rem; text-align: center;">
+        <div class="logo" style="margin-bottom: 1rem;">AURELIA</div>
+        <p style="font-size: 0.7rem; letter-spacing: 0.1rem; text-transform: uppercase;">&copy; 2026 AURELIA Fashion House. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AURELIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="scrolled">
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-tools">
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main style="margin-top: 8rem;">
+        <section class="section">
+            <div class="container" style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+                <div class="fade-in">
+                    <h1 class="serif" style="font-size: 3.5rem; margin-bottom: 2rem;">Get in Touch</h1>
+                    <p style="margin-bottom: 3rem;">Whether you are seeking a bespoke fitting or have an inquiry regarding our collections, our team is at your disposal.</p>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <h4 class="serif" style="color: var(--gold); margin-bottom: 0.5rem;">Atelier Milan</h4>
+                        <p>Via Montenapoleone, 12, 20121 Milano MI, Italy</p>
+                    </div>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <h4 class="serif" style="color: var(--gold); margin-bottom: 0.5rem;">Client Relations</h4>
+                        <p>concierge@aurelia-fashion.com</p>
+                        <p>+39 02 12345678</p>
+                    </div>
+                </div>
+
+                <div class="fade-in">
+                    <form id="contact-form" style="background: var(--gray); padding: 3rem;">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Inquiry</label>
+                            <textarea id="contact-message" class="form-control" rows="5" placeholder="How may we assist you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Components -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3 class="serif">Your Bag</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn-primary" style="width:100%; text-align:center;">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <div class="chat-fab" id="chat-fab">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="chat-window" id="chat-window">
+        <div class="chat-header">
+            <span class="serif">AI Concierge</span>
+            <span id="close-chat" style="cursor:pointer;">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message ai">I am here to assist with your inquiry.</div>
+        </div>
+        <form class="chat-input" id="chat-form">
+            <input type="text" id="chat-input-field" placeholder="Type your message..." autocomplete="off">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <footer style="background: var(--obsidian); color: #888; padding: 4rem; text-align: center;">
+        <div class="logo" style="margin-bottom: 1rem;">AURELIA</div>
+        <p style="font-size: 0.7rem; letter-spacing: 0.1rem; text-transform: uppercase;">&copy; 2026 AURELIA Fashion House. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

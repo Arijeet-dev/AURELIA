@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | AURELIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="scrolled"> <!-- Fixed solid for about page top -->
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-tools">
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main style="margin-top: 8rem;">
+        <section class="section">
+            <div class="container" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h1 class="serif fade-in" style="font-size: 4rem; margin-bottom: 2rem;">Our Story</h1>
+                <p class="fade-in" style="font-size: 1.2rem; line-height: 2; margin-bottom: 4rem;">
+                    Founded in the heart of Milan, AURELIA is more than a fashion house; it is a testament to the enduring beauty of artisanal craftsmanship. We believe that true luxury lies in the details—the whisper of Italian silk against the skin, the warmth of hand-sourced cashmere, and the precision of a master tailor's hand.
+                </p>
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1000&auto=format&fit=crop" alt="Atelier" class="fade-in" style="width: 100%; margin-bottom: 4rem;">
+                <h2 class="serif fade-in" style="font-size: 2.5rem; margin-bottom: 1.5rem;">The Philosophy</h2>
+                <p class="fade-in" style="margin-bottom: 4rem;">
+                    Our philosophy is rooted in "Lento Lusso"—Slow Luxury. We do not chase trends. Instead, we curate collections that transcend the ephemeral nature of the fashion cycle, creating heirlooms for the modern wardrobe.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Components -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3 class="serif">Your Bag</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn-primary" style="width:100%; text-align:center;">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <div class="chat-fab" id="chat-fab">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="chat-window" id="chat-window">
+        <div class="chat-header">
+            <span class="serif">AI Concierge</span>
+            <span id="close-chat" style="cursor:pointer;">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message ai">How can I help you learn more about AURELIA?</div>
+        </div>
+        <form class="chat-input" id="chat-form">
+            <input type="text" id="chat-input-field" placeholder="Ask about our heritage..." autocomplete="off">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <footer style="background: var(--obsidian); color: #888; padding: 4rem; text-align: center;">
+        <div class="logo" style="margin-bottom: 1rem;">AURELIA</div>
+        <p style="font-size: 0.7rem; letter-spacing: 0.1rem; text-transform: uppercase;">&copy; 2026 AURELIA Fashion House. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
